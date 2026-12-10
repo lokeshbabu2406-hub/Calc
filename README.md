@@ -1,4 +1,4 @@
-# Ex.05 Design of a Standard Calculator
+# Ex.06 Design of a Standard Calculator
 ## Date:03/12/2026
 
 ## AIM:
